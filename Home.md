@@ -1,3 +1,8 @@
-Welcome to the Code wiki!
+### Code Wiki
+
+Server Naming<br/>
+http://mnx.io/blog/a-proper-server-naming-scheme/
+
+[[ClassNaming]]<br/>
 
 [[StructureMap]]
