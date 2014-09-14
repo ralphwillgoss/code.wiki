@@ -23,3 +23,6 @@ Control<br>
 Form<br>
 Document<br/>
 File<br/>
+Dto<br/>
+Data<br/>
+Contract<br/>
