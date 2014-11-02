@@ -16,7 +16,8 @@ Mediator<br/>
 Observer<br/>
 Controller<br/>
 Service<br/>
-Provider<br/>
+### Provider<br/>
+Used for objects that behave similar to the strategy pattern<br/>
 Dispatcher<br/>
 View<br/>
 Control<br>
