@@ -3,6 +3,6 @@
 Server Naming<br/>
 http://mnx.io/blog/a-proper-server-naming-scheme/
 
-[[ClassNaming]]<br/>
+[[Class Naming]]<br/>
 
-[[StructureMap]]
+[[Structure Map]]
