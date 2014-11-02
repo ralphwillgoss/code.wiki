@@ -27,3 +27,4 @@ Dto<br/>
 Data<br/>
 Contract<br/>
 Parameter<br/>
+Resolver
