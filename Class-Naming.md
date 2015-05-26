@@ -28,4 +28,6 @@ Data<br/>
 Contract<br/>
 Parameter<br/>
 Resolver<br/>
-Context
+Context<br/>
+
+http://www.slideshare.net/mobile/pirhilton/how-to-name-things-the-hardest-problem-in-programming
