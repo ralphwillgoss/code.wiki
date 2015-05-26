@@ -2,8 +2,8 @@
 Ideas for naming classes.<br><br>
 These are typically appended after the class in question:<br/>
 Repository<br/>
-Helper<br/>
-Manager<br/>
+Helper (try and break it down more)<br/>
+Manager (manages what?)<br/>
 Factory<br/>
 Facade<br/>
 Builder<br/>
