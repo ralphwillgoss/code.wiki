@@ -20,6 +20,7 @@ Service<br/>
 Provider (Used for objects that behave similar to the Strategy and Factory patterns)<br/>
 Dispatcher<br/>
 Resolver<br/>
+Generator<br/>
 <br/>
 **Parents/Containers**<br/>
 Controller<br/>
