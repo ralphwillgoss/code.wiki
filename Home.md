@@ -1,6 +1,6 @@
 ### Code Wiki
 
-Server Naming:http://mnx.io/blog/a-proper-server-naming-scheme/
+Server Naming: http://mnx.io/blog/a-proper-server-naming-scheme/
 
 [[Class Naming]]<br/>
 
