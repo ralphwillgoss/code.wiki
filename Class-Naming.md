@@ -38,7 +38,7 @@ Parameter
 Context  
 Result
 Value
-Entity
+Entity  
 Arg
 
 http://www.slideshare.net/mobile/pirhilton/how-to-name-things-the-hardest-problem-in-programming
