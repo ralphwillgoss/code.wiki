@@ -36,8 +36,8 @@ Data
 Contract  
 Parameter  
 Context  
-Result
-Value
+Result  
+Value  
 Entity  
 Arg
 
