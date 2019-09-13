@@ -35,6 +35,7 @@ Dto
 Data  
 Contract  
 Parameter  
+Fixture  
 Context  
 Result  
 Value  
