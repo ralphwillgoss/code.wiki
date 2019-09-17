@@ -27,6 +27,7 @@ Controller
 View  
 Control  
 Form  
+Collection  
   
 **State**  
 Document  
